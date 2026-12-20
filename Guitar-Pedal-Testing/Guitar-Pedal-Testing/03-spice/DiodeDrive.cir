@@ -1,0 +1,16 @@
+Diode Drive - 440 Hz transient test, maximum drive and volume
+* Linear high-gain op amp approximation, no rail or slew limits.
+* Input is 200 mV peak-to-peak. Plot V(in), V(amp), V(out).
+Vin in 0 SIN(0 0.1 440)
+Cin in plus 100n
+Rbias plus 0 470k
+Eamp amp 0 plus minus 100000
+Rg minus 0 10k
+Rf amp minus 110k
+Rlim amp out 4.7k
+Dpos out 0 Dsig
+Dneg 0 out Dsig
+Rvol out 0 100k
+.model Dsig D(Is=2.52n N=1.752 Rs=0.568)
+.tran 2u 15m 0 2u
+.end

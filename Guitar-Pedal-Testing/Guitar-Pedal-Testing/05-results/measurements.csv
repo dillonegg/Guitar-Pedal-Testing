@@ -1,0 +1,6 @@
+measurement,value,unit,source
+input_pp,0.199999928474,Vpp,LTspice 10-15 ms
+amp_pp,2.40015125275,Vpp,LTspice 10-15 ms
+output_pp,0.993305444717,Vpp,LTspice 10-15 ms
+cycle,0.00227261360761,s,LTspice rising crossings
+frequency_hz,440.022006667,Hz,LTspice reciprocal period
